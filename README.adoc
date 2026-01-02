@@ -1,0 +1,24 @@
+= Over dit archief
+
+Dit archief bevat het TEI-bronbestand, evenals afgeleide tekst- en HTML-bestanden van een eboek dat is gepubliceerd door https://www.gutenberg.org/[Project Gutenberg]. Net als de versie die op Project Gutenberg is gepubliceerd, is dit eboek vrij van auteursrechten in de Verenigde Staten. Er wordt geen uitspraak gedaan over de auteursrechtelijke status buiten de Verenigde Staten.
+
+De versie die in dit archief wordt onderhouden, kan enigszins afwijken van de versie die bij Project Gutenberg wordt beheerd. Meestal worden correcties eerst hier aangebracht en pas daarna opnieuw op Project Gutenberg geplaatst. Wanneer je een probleem tegenkomt in deze tekst, meld het dan hier.
+
+== Over dit eboek
+
+[cols="1,3"]
+|===
+|Veld |Waarde
+
+|Titel |Geschiedenis van Arthur Pendennis, zijn voor- en tegenspoed, zijn vrienden en zijn grootsten vijand
+|Korte titel |Arthur Pendennis
+|Oorspronkelijke titel |The history of Pendennis: his fortunes and misfortunes, his friends and his greatest enemy
+|Auteur |William Makepeace Thackeray (1811–1863)
+|Vertaler |Mark Prager Lindo (1819–1877)
+|Uitgever |Project Gutenberg, Urbana, Illinois, USA., 2025-12-31
+|Uitgiftedatum |2025-12-31
+|Beschikbaarheid |Dit eBoek is voor kosteloos gebruik door iedereen overal, met vrijwel geen beperkingen van welke soort dan ook. U mag het kopiëren, weggeven of hergebruiken onder de voorwaarden van de Project Gutenberg Licentie in dit eBoek of on-line op https://www.gutenberg.org/[www.gutenberg.org]. Dit eBoek is geproduceerd door Nico Winkel voor Project Gutenberg.
+|Aantal woorden |378392 (ongeveer 1263 bladzijden) 
+|PG eboeknummer |https://www.gutenberg.org/ebooks/77583[77583]
+|QR-code voor download a|image::Processed/images@1/qr77583.png[QR code,148,148]
+|===

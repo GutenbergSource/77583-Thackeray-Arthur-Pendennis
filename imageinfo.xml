@@ -1,0 +1,11 @@
+<images xmlns="http://www.gutenberg.ph/2006/schemas/imageinfo">
+<image path="images/new-cover.jpg" filesize="211843" filedate="2025-12-31 09:31:45" width="960px" height="1440px"/>
+<image path="images/qr77583.png" filesize="331" filedate="2025-12-31 13:51:59" width="296px" height="296px"/>
+<image path="images/titlepage.png" filesize="28245" filedate="2025-12-31 09:31:45" width="932px" height="1440px"/>
+<image path="images@1/new-cover.jpg" filesize="61444" filedate="2025-12-29 11:23:42" width="480px" height="720px"/>
+<image path="images@1/qr77583.png" filesize="265" filedate="2025-12-31 13:52:09" width="148px" height="148px"/>
+<image path="images@1/titlepage.png" filesize="11501" filedate="2025-12-29 21:44:15" width="466px" height="720px"/>
+<image path="images@2/new-cover.jpg" filesize="211843" filedate="2025-12-29 11:23:04" width="960px" height="1440px"/>
+<image path="images@2/qr77583.png" filesize="331" filedate="2025-12-31 13:52:23" width="296px" height="296px"/>
+<image path="images@2/titlepage.png" filesize="28245" filedate="2025-12-29 21:44:28" width="932px" height="1440px"/>
+</images>
